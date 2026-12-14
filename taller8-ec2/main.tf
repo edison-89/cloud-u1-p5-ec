@@ -21,7 +21,7 @@ resource "aws_security_group" "mi-sg" {
     protocol    = "tcp"
     cidr_blocks = ["0.0.0.0/0"]
   }
-  #regla de salida para HTTP
+  #regla de salida para HTTP.
   egress {
     from_port   = 80
     to_port     = 80

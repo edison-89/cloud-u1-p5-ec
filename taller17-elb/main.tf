@@ -108,12 +108,14 @@ resource "aws_lb" "mi-alb" {
   load_balancer_type = "application"
   ip_address_type    = "ipv4"
   security_groups    = [aws_security_group.mi-sg-elb.id] #asign
-  subnets = ["subnet-0512db6d551691b21",
+  subnets = [
+    "subnet-0512db6d551691b21",
     "subnet-0d6cab2a2c5cf087c",
     "subnet-0773df76b1d41dca8",
     "subnet-0160061b989982d24",
     "subnet-00ff2406394c4f55f",
-  "subnet-0e2b84cbacd6e8762"] #subnets publicas del VPC
+    "subnet-0e2b84cbacd6e8762"
+  ] #subnets publicas del VPC
 
 
   tags = {
